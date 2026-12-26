@@ -1,1 +1,900 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Brachial Plexus Anatomy & Clinical Guide | PhysioHub Learning</title>
+
+<meta name="description" content="Comprehensive physiotherapy learning guide to brachial plexus anatomy, branches, nerve injuries, clinical examination and rehabilitation.">
+
+<style>
+:root {
+  --navy:#10243a;
+  --blue:#1769aa;
+  --teal:#079b91;
+  --light:#f2f7fb;
+  --white:#ffffff;
+  --text:#243447;
+  --muted:#64748b;
+  --border:#dce5ee;
+  --green:#16865d;
+}
+* {box-sizing:border-box;scroll-behavior:smooth}
+body {
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.75;
+}
+header {
+  background:linear-gradient(120deg,#10243a,#1769aa);
+  color:white;
+  padding:30px 6%;
+}
+header a {color:white;text-decoration:none}
+.brand {font-size:22px;font-weight:bold}
+nav {
+  display:flex;flex-wrap:wrap;gap:15px;
+  margin-top:18px;
+}
+nav a {font-size:14px}
+.hero {
+  padding:45px 6%;
+  background:linear-gradient(120deg,#e3f3fa,#e3f8f3);
+}
+.hero h1 {font-size:clamp(30px,5vw,48px);color:var(--navy)}
+.hero p {max-width:800px}
+.container {
+  max-width:1150px;
+  margin:auto;
+  padding:25px 18px;
+}
+.layout {
+  display:grid;
+  grid-template-columns:245px 1fr;
+  gap:25px;
+}
+aside {
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  height:max-content;
+  position:sticky;
+  top:15px;
+}
+aside a {
+  display:block;
+  color:var(--blue);
+  text-decoration:none;
+  padding:6px 0;
+  font-size:14px;
+}
+main section {
+  background:white;
+  padding:25px;
+  margin-bottom:20px;
+  border-radius:13px;
+  border:1px solid var(--border);
+}
+h2 {color:var(--navy);border-bottom:2px solid #e5eef5;padding-bottom:10px}
+h3 {color:var(--blue);margin-top:25px}
+p {margin:12px 0}
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin:18px 0;
+  font-size:14px;
+}
+th,td {
+  border:1px solid var(--border);
+  padding:11px;
+  text-align:left;
+  vertical-align:top;
+}
+th {background:#eaf3fa;color:var(--navy)}
+.note {
+  background:#e8f6f4;
+  border-left:4px solid var(--teal);
+  padding:14px;
+  margin:18px 0;
+  border-radius:5px;
+}
+.warning {
+  background:#fff5e8;
+  border-left:4px solid #e59b32;
+  padding:14px;
+  margin:18px 0;
+}
+.diagram {
+  background:#f8fbff;
+  border:1px solid var(--border);
+  padding:15px;
+  border-radius:12px;
+  margin:20px 0;
+  overflow-x:auto;
+}
+.diagram svg {width:100%;height:auto;min-width:320px}
+.pill {
+  display:inline-block;
+  padding:5px 11px;
+  background:#e7f3fc;
+  color:#1769aa;
+  border-radius:20px;
+  font-size:12px;
+  margin:3px;
+}
+.card-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:14px;
+}
+.mini-card {
+  padding:16px;
+  background:#f3f8fc;
+  border:1px solid var(--border);
+  border-radius:10px;
+}
+button {
+  background:var(--blue);
+  color:white;
+  border:0;
+  border-radius:7px;
+  padding:11px 17px;
+  cursor:pointer;
+  margin-top:10px;
+}
+button:hover {background:var(--navy)}
+.question {
+  border-bottom:1px solid var(--border);
+  padding:15px 0;
+}
+.question label {display:block;margin:7px 0;cursor:pointer}
+.feedback {font-weight:bold;margin-top:8px}
+input[type=search] {
+  padding:12px;
+  width:100%;
+  border:1px solid var(--border);
+  border-radius:8px;
+}
+footer {
+  background:var(--navy);
+  color:white;
+  padding:25px;
+  text-align:center;
+}
+@media(max-width:800px) {
+  .layout {grid-template-columns:1fr}
+  aside {position:static}
+  nav {gap:10px}
+  main section {padding:18px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">PhysioHub Learning</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#overview">Overview</a>
+    <a href="#anatomy">Anatomy</a>
+    <a href="#branches">Branches</a>
+    <a href="#clinical">Clinical</a>
+    <a href="#assessment">Assessment</a>
+    <a href="#rehab">Rehabilitation</a>
+    <a href="#quiz">MCQs</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <span class="pill">NEUROANATOMY</span>
+  <span class="pill">BPT / MPT LEARNING</span>
+  <span class="pill">CLINICAL PHYSIOTHERAPY</span>
+
+  <h1>Brachial Plexus</h1>
+  <p>
+    A comprehensive learning resource covering the anatomy,
+    organisation, branches, motor and sensory distribution,
+    common nerve injuries, clinical examination and rehabilitation
+    principles of the brachial plexus.
+  </p>
+  <p><strong>Learning level:</strong> Undergraduate and postgraduate physiotherapy students</p>
+</div>
+
+<div class="container">
+<div class="layout">
+
+<aside>
+  <h3>Contents</h3>
+  <a href="#overview">1. Overview</a>
+  <a href="#objectives">2. Learning objectives</a>
+  <a href="#anatomy">3. Anatomy</a>
+  <a href="#organisation">4. Organisation</a>
+  <a href="#branches">5. Branches</a>
+  <a href="#terminal">6. Terminal nerves</a>
+  <a href="#functions">7. Motor and sensory</a>
+  <a href="#clinical">8. Clinical conditions</a>
+  <a href="#assessment">9. Assessment</a>
+  <a href="#rehab">10. Physiotherapy</a>
+  <a href="#case">11. Case study</a>
+  <a href="#quiz">12. MCQs</a>
+  <a href="#glossary">13. Glossary</a>
+  <a href="#references">14. References</a>
+</aside>
+
+<main>
+
+<section id="overview">
+<h2>1. Overview</h2>
+
+<p>
+The brachial plexus is a complex network of nerves formed mainly
+by the anterior rami of spinal nerves C5, C6, C7, C8 and T1.
+It provides motor and sensory innervation to most of the upper limb.
+</p>
+
+<p>
+It carries information between the spinal cord and the shoulder,
+arm, forearm and hand. Injury to different parts of this network
+can produce characteristic patterns of weakness, sensory loss
+and functional impairment.
+</p>
+
+<div class="note">
+<strong>Key concept:</strong>
+The classical organisation of the brachial plexus is:
+Roots → Trunks → Divisions → Cords → Terminal branches.
+</div>
+
+<h3>Why is it important in physiotherapy?</h3>
+<ul>
+<li>Understanding upper-limb neurological deficits.</li>
+<li>Localising peripheral nerve injuries.</li>
+<li>Evaluating muscle weakness and sensory changes.</li>
+<li>Planning functional rehabilitation.</li>
+<li>Understanding traumatic and obstetric plexus injuries.</li>
+</ul>
+</section>
+
+<section id="objectives">
+<h2>2. Learning Objectives</h2>
+By the end of this module, learners should be able to:
+<ul>
+<li>Explain the formation of the brachial plexus.</li>
+<li>Identify its five major anatomical components.</li>
+<li>Describe important collateral and terminal branches.</li>
+<li>Explain the motor and sensory distribution.</li>
+<li>Recognise common brachial plexus injury patterns.</li>
+<li>Perform a structured neurological examination.</li>
+<li>Discuss appropriate physiotherapy rehabilitation principles.</li>
+</ul>
+</section>
+
+<section id="anatomy">
+<h2>3. Anatomy of the Brachial Plexus</h2>
+
+<h3>3.1 Formation</h3>
+<p>
+The plexus is formed by the anterior rami of C5–T1.
+Anatomical variations exist. A prefixed plexus may receive
+contribution from C4, while a postfixed plexus may receive
+contribution from T2.
+</p>
+
+<h3>3.2 Anatomical location</h3>
+<p>
+The plexus begins in the lower cervical region. Its roots and
+trunks pass through the neck, the divisions pass behind the
+clavicle, and the cords are arranged around the second part
+of the axillary artery in the axilla.
+</p>
+
+<div class="diagram">
+<h3>Original schematic: Brachial plexus organisation</h3>
+<svg viewBox="0 0 700 700" role="img" aria-label="Schematic of the brachial plexus showing roots, trunks, divisions, cords and terminal branches">
+<defs>
+<style>
+.node{fill:#e5f2fb;stroke:#1769aa;stroke-width:2}
+.node2{fill:#dff5ef;stroke:#079b91;stroke-width:2}
+.txt{font: bold 15px Arial;fill:#10243a}
+.line{stroke:#64748b;stroke-width:2;fill:none}
+.small{font:12px Arial;fill:#334155}
+</style>
+</defs>
+<text x="350" y="25" text-anchor="middle" class="txt">ROOTS</text>
+<g>
+<rect class="node" x="45" y="45" width="90" height="36" rx="8"/>
+<rect class="node" x="155" y="45" width="90" height="36" rx="8"/>
+<rect class="node" x="265" y="45" width="90" height="36" rx="8"/>
+<rect class="node" x="375" y="45" width="90" height="36" rx="8"/>
+<rect class="node" x="485" y="45" width="90" height="36" rx="8"/>
+<text class="txt" x="90" y="68" text-anchor="middle">C5</text>
+<text class="txt" x="200" y="68" text-anchor="middle">C6</text>
+<text class="txt" x="310" y="68" text-anchor="middle">C7</text>
+<text class="txt" x="420" y="68" text-anchor="middle">C8</text>
+<text class="txt" x="530" y="68" text-anchor="middle">T1</text>
+</g>
+<text x="350" y="115" text-anchor="middle" class="txt">TRUNKS</text>
+<path class="line" d="M90 81 L90 130 L200 165 M200 81 L200 165 M310 81 L310 165 M420 81 L420 130 L310 165 M530 81 L530 130 L420 165"/>
+<rect class="node" x="105" y="145" width="130" height="38" rx="8"/>
+<rect class="node" x="260" y="145" width="100" height="38" rx="8"/>
+<rect class="node" x="405" y="145" width="130" height="38" rx="8"/>
+<text class="txt" x="170" y="169" text-anchor="middle">Upper C5–C6</text>
+<text class="txt" x="310" y="169" text-anchor="middle">Middle C7</text>
+<text class="txt" x="470" y="169" text-anchor="middle">Lower C8–T1</text>
+
+<text x="350" y="225" text-anchor="middle" class="txt">DIVISIONS</text>
+<path class="line" d="M170 183 L170 240 L100 270 M170 240 L210 270 M310 183 L310 270 M470 183 L470 240 L390 270 M470 240 L500 270"/>
+<g class="node">
+<rect x="45" y="270" width="110" height="35" rx="7"/>
+<rect x="165" y="270" width="110" height="35" rx="7"/>
+<rect x="285" y="270" width="110" height="35" rx="7"/>
+<rect x="405" y="270" width="110" height="35" rx="7"/>
+<rect x="525" y="270" width="110" height="35" rx="7"/>
+</g>
+<g class="small" text-anchor="middle">
+<text x="100" y="292">Anterior</text>
+<text x="220" y="292">Posterior</text>
+<text x="340" y="292">Anterior</text>
+<text x="460" y="292">Anterior</text>
+<text x="580" y="292">Posterior</text>
+</g>
+<text x="350" y="350" text-anchor="middle" class="txt">CORDS</text>
+<path class="line" d="M100 305 L100 370 L200 390 M340 305 L340 370 L200 390 M460 305 L460 370 L200 390 M220 305 L220 390 L350 390 M580 305 L580 370 L350 390 L480 390"/>
+<rect class="node2" x="80" y="385" width="180" height="42" rx="8"/>
+<rect class="node2" x="275" y="385" width="150" height="42" rx="8"/>
+<rect class="node2" x="440" y="385" width="180" height="42" rx="8"/>
+<text class="txt" x="170" y="411" text-anchor="middle">Lateral cord</text>
+<text class="txt" x="350" y="411" text-anchor="middle">Posterior cord</text>
+<text class="txt" x="530" y="411" text-anchor="middle">Medial cord</text>
+<text x="350" y="465" text-anchor="middle" class="txt">TERMINAL BRANCHES</text>
+<path class="line" d="M170 427 L170 490 L90 520 M170 490 L220 520 M350 427 L350 520 M530 427 L530 490 L450 520 M530 490 L570 520"/>
+<g class="node">
+<rect x="15" y="520" width="125" height="55" rx="8"/>
+<rect x="150" y="520" width="125" height="55" rx="8"/>
+<rect x="285" y="520" width="130" height="55" rx="8"/>
+<rect x="425" y="520" width="125" height="55" rx="8"/>
+<rect x="560" y="520" width="125" height="55" rx="8"/>
+</g>
+<g class="small" text-anchor="middle">
+<text x="77" y="542">Musculo-</text><text x="77" y="557">cutaneous</text>
+<text x="212" y="542">Median</text>
+<text x="350" y="542">Radial</text>
+<text x="487" y="542">Axillary</text>
+<text x="622" y="542">Ulnar</text>
+</g>
+<text x="350" y="630" text-anchor="middle" class="small">Simplified educational schematic; not to anatomical scale.</text>
+</svg>
+</div>
+
+<h3>3.3 The five components</h3>
+<table>
+<tr><th>Component</th><th>Description</th></tr>
+<tr><td>Roots</td><td>Anterior rami of C5, C6, C7, C8 and T1.</td></tr>
+<tr><td>Trunks</td><td>Upper, middle and lower trunks.</td></tr>
+<tr><td>Divisions</td><td>Each trunk divides into anterior and posterior divisions.</td></tr>
+<tr><td>Cords</td><td>Lateral, posterior and medial cords.</td></tr>
+<tr><td>Terminal branches</td><td>Musculocutaneous, axillary, radial, median and ulnar nerves.</td></tr>
+</table>
+
+<h3>3.4 Trunks</h3>
+<ul>
+<li><strong>Upper trunk:</strong> formed by C5 and C6.</li>
+<li><strong>Middle trunk:</strong> continuation of C7.</li>
+<li><strong>Lower trunk:</strong> formed by C8 and T1.</li>
+</ul>
+
+<h3>3.5 Divisions</h3>
+<p>
+Each trunk divides into an anterior and a posterior division.
+In general, anterior divisions contribute to nerves supplying
+anterior compartments, while posterior divisions contribute
+to nerves supplying posterior compartments. This is a useful
+organising principle, not an absolute rule for every muscle.
+</p>
+
+<h3>3.6 Cords</h3>
+<p>
+The cords are named according to their relationship to the
+second part of the axillary artery.
+</p>
+<ul>
+<li><strong>Lateral cord:</strong> mainly anterior divisions of upper and middle trunks.</li>
+<li><strong>Medial cord:</strong> anterior division of lower trunk.</li>
+<li><strong>Posterior cord:</strong> formed by the union of all three posterior divisions.</li>
+</ul>
+</section>
+
+<section id="organisation">
+<h2>4. Root Values and Important Functions</h2>
+<table>
+<tr><th>Root</th><th>Important functional contributions</th></tr>
+<tr><td>C5</td><td>Shoulder abduction and elbow flexion contributions.</td></tr>
+<tr><td>C6</td><td>Elbow flexion and wrist extension contributions.</td></tr>
+<tr><td>C7</td><td>Elbow extension and wrist/finger extension contributions.</td></tr>
+<tr><td>C8</td><td>Finger flexion and hand function contributions.</td></tr>
+<tr><td>T1</td><td>Intrinsic hand muscle function contributions.</td></tr>
+</table>
+<div class="warning">
+Dermatomes and myotomes overlap. These are clinical patterns,
+not exclusive one-root-to-one-muscle relationships.
+</div>
+</section>
+
+<section id="branches">
+<h2>5. Branches of the Brachial Plexus</h2>
+
+<h3>5.1 Branches from roots</h3>
+<table>
+<tr><th>Nerve</th><th>Root value</th><th>Important supply</th></tr>
+<tr><td>Dorsal scapular nerve</td><td>Usually C5</td><td>Rhomboids and often levator scapulae.</td></tr>
+<tr><td>Long thoracic nerve</td><td>C5–C7</td><td>Serratus anterior.</td></tr>
+</table>
+
+<h3>5.2 Branches from trunks</h3>
+<table>
+<tr><th>Nerve</th><th>Origin</th><th>Supply</th></tr>
+<tr><td>Suprascapular nerve</td><td>Upper trunk</td><td>Supraspinatus and infraspinatus.</td></tr>
+<tr><td>Nerve to subclavius</td><td>Upper trunk</td><td>Subclavius.</td></tr>
+</table>
+
+<h3>5.3 Branches from cords</h3>
+<table>
+<tr><th>Cord</th><th>Branches</th></tr>
+<tr><td>Lateral</td><td>Lateral pectoral nerve, musculocutaneous nerve, lateral root of median nerve.</td></tr>
+<tr><td>Medial</td><td>Medial pectoral nerve, medial cutaneous nerve of arm, medial cutaneous nerve of forearm, ulnar nerve, medial root of median nerve.</td></tr>
+<tr><td>Posterior</td><td>Upper subscapular, thoracodorsal, lower subscapular, axillary and radial nerves.</td></tr>
+</table>
+
+<div class="note">
+<strong>Clinical reminder:</strong> The long thoracic nerve is particularly
+important because serratus anterior weakness may cause medial scapular
+winging and impaired upward rotation.
+</div>
+</section>
+
+<section id="terminal">
+<h2>6. Five Major Terminal Nerves</h2>
+
+<h3>6.1 Musculocutaneous nerve</h3>
+<p><strong>Root values:</strong> Mainly C5–C7.</p>
+<p><strong>Origin:</strong> Lateral cord.</p>
+<p><strong>Motor supply:</strong> Coracobrachialis, biceps brachii and brachialis.</p>
+<p><strong>Sensory supply:</strong> Lateral skin of the forearm through its continuation as the lateral cutaneous nerve of forearm.</p>
+<p><strong>Clinical relevance:</strong> Injury may produce weakness of elbow flexion and reduced sensation over the lateral forearm.</p>
+
+<h3>6.2 Axillary nerve</h3>
+<p><strong>Root values:</strong> C5–C6.</p>
+<p><strong>Origin:</strong> Posterior cord.</p>
+<p><strong>Motor supply:</strong> Deltoid and teres minor.</p>
+<p><strong>Sensory supply:</strong> Skin over the upper lateral arm (regimental badge area).</p>
+<p><strong>Clinical relevance:</strong> May be injured with shoulder dislocation or proximal humeral trauma.</p>
+
+<h3>6.3 Radial nerve</h3>
+<p><strong>Root values:</strong> C5–T1.</p>
+<p><strong>Origin:</strong> Posterior cord.</p>
+<p><strong>Motor supply:</strong> Triceps and most wrist and finger extensors.</p>
+<p><strong>Sensory supply:</strong> Posterior arm and forearm, and part of the dorsolateral hand.</p>
+<p><strong>Clinical relevance:</strong> Significant injury may produce wrist drop.</p>
+
+<h3>6.4 Median nerve</h3>
+<p><strong>Root values:</strong> C5–T1.</p>
+<p><strong>Origin:</strong> Lateral and medial roots from their respective cords.</p>
+<p><strong>Motor supply:</strong> Most forearm flexors and thenar muscles, with important exceptions including flexor carpi ulnaris and the medial half of flexor digitorum profundus.</p>
+<p><strong>Sensory supply:</strong> Lateral palm and palmar surfaces of the lateral three and a half digits; distal dorsal tips of these digits.</p>
+<p><strong>Clinical relevance:</strong> Lesions can affect thumb opposition and precision grip.</p>
+
+<h3>6.5 Ulnar nerve</h3>
+<p><strong>Root values:</strong> C8–T1, sometimes with C7 contribution.</p>
+<p><strong>Origin:</strong> Medial cord.</p>
+<p><strong>Motor supply:</strong> Flexor carpi ulnaris, medial half of flexor digitorum profundus and most intrinsic hand muscles.</p>
+<p><strong>Sensory supply:</strong> Medial one and a half digits and adjacent hand.</p>
+<p><strong>Clinical relevance:</strong> Injury may affect finger abduction/adduction and produce an ulnar claw pattern in some lesions.</p>
+</section>
+
+<section id="functions">
+<h2>7. Motor and Sensory Distribution</h2>
+
+<h3>7.1 Important myotomes</h3>
+<table>
+<tr><th>Root</th><th>Movement to test</th><th>Example muscle</th></tr>
+<tr><td>C5</td><td>Shoulder abduction</td><td>Deltoid</td></tr>
+<tr><td>C6</td><td>Elbow flexion / wrist extension</td><td>Biceps / wrist extensors</td></tr>
+<tr><td>C7</td><td>Elbow extension</td><td>Triceps</td></tr>
+<tr><td>C8</td><td>Finger flexion</td><td>Finger flexors</td></tr>
+<tr><td>T1</td><td>Finger abduction</td><td>Interossei</td></tr>
+</table>
+
+<h3>7.2 Common dermatome landmarks</h3>
+<table>
+<tr><th>Root</th><th>Typical landmark</th></tr>
+<tr><td>C5</td><td>Lateral upper arm</td></tr>
+<tr><td>C6</td><td>Thumb region</td></tr>
+<tr><td>C7</td><td>Middle finger</td></tr>
+<tr><td>C8</td><td>Little finger region</td></tr>
+<tr><td>T1</td><td>Medial forearm</td></tr>
+</table>
+<p>
+Dermatome maps vary between references and individuals.
+Assess both sides and interpret findings alongside other tests.
+</p>
+</section>
+
+<section id="clinical">
+<h2>8. Clinical Conditions and Injuries</h2>
+
+<h3>8.1 Upper trunk injury – Erb-type palsy</h3>
+<p>
+An upper trunk lesion commonly affects C5–C6 contributions.
+It can occur following traction injuries and may cause weakness
+of shoulder abduction, external rotation and elbow flexion.
+</p>
+<ul>
+<li>Possible weakness of deltoid and supraspinatus.</li>
+<li>Possible weakness of biceps and other elbow flexors.</li>
+<li>Sensory changes may occur over the lateral arm and forearm.</li>
+<li>The classic description is the “waiter's tip” posture.</li>
+</ul>
+
+<h3>8.2 Lower trunk injury – Klumpke-type palsy</h3>
+<p>
+A lower trunk lesion commonly affects C8–T1 contributions.
+Intrinsic hand weakness may be prominent.
+</p>
+<ul>
+<li>Weakness of intrinsic hand muscles.</li>
+<li>Difficulty with fine motor tasks and grip control.</li>
+<li>Sensory changes may involve the medial forearm and hand.</li>
+<li>Severe cases may demonstrate a clawing posture.</li>
+</ul>
+
+<h3>8.3 Long thoracic nerve injury</h3>
+<ul>
+<li>Serratus anterior weakness.</li>
+<li>Medial scapular winging may occur.</li>
+<li>Reduced scapular upward rotation.</li>
+<li>Difficulty with overhead reaching or pushing.</li>
+</ul>
+
+<h3>8.4 Brachial plexus traction injury</h3>
+<p>
+Traction may stretch or disrupt different parts of the plexus.
+The clinical presentation depends on the structures affected
+and the severity of the injury.
+</p>
+
+<h3>8.5 Thoracic outlet syndrome</h3>
+<p>
+Thoracic outlet syndrome describes a group of conditions involving
+compression of neurovascular structures in the thoracic outlet.
+Neurogenic thoracic outlet syndrome may involve the brachial plexus.
+Symptoms and diagnostic criteria require careful clinical evaluation.
+</p>
+
+<div class="warning">
+Not every patient with arm pain, tingling or weakness has a
+brachial plexus injury. Cervical radiculopathy, peripheral nerve
+entrapment, shoulder pathology and other conditions must be considered.
+</div>
+</section>
+
+<section id="assessment">
+<h2>9. Physiotherapy Clinical Assessment</h2>
+
+<h3>9.1 Subjective assessment</h3>
+<ul>
+<li>Mechanism and date of injury.</li>
+<li>History of trauma, surgery or obstetric complications.</li>
+<li>Pain location, severity and behaviour.</li>
+<li>Numbness, tingling or altered sensation.</li>
+<li>Weakness and functional limitations.</li>
+<li>Dominant hand and occupational demands.</li>
+<li>Previous investigations and medical management.</li>
+</ul>
+
+<h3>9.2 Observation</h3>
+<ul>
+<li>Posture and shoulder position.</li>
+<li>Scapular alignment and winging.</li>
+<li>Muscle wasting or asymmetry.</li>
+<li>Protective postures and abnormal limb positioning.</li>
+<li>Skin changes or signs of swelling.</li>
+</ul>
+
+<h3>9.3 Motor examination</h3>
+<p>
+Assess relevant myotomes and individual muscles using standardised
+manual muscle testing. Record strength, pain and compensatory movement.
+</p>
+
+<h3>9.4 Sensory examination</h3>
+<ul>
+<li>Light touch.</li>
+<li>Pinprick where clinically appropriate.</li>
+<li>Comparison with the unaffected side.</li>
+<li>Dermatomal and peripheral nerve sensory territories.</li>
+</ul>
+
+<h3>9.5 Reflex examination</h3>
+<table>
+<tr><th>Reflex</th><th>Common root contribution</th></tr>
+<tr><td>Biceps</td><td>C5–C6</td></tr>
+<tr><td>Brachioradialis</td><td>C5–C6</td></tr>
+<tr><td>Triceps</td><td>C7–C8</td></tr>
+</table>
+
+<h3>9.6 Functional assessment</h3>
+<ul>
+<li>Reach to head and face.</li>
+<li>Hand-to-mouth movement.</li>
+<li>Grip and pinch tasks.</li>
+<li>Buttoning and dressing.</li>
+<li>Object lifting and carrying.</li>
+<li>Work and daily activity limitations.</li>
+</ul>
+
+<h3>9.7 Investigations</h3>
+<p>
+Depending on the clinical situation, the medical team may consider
+electrodiagnostic studies, imaging and other investigations.
+Interpret results in relation to the timing of injury and clinical findings.
+</p>
+
+<div class="note">
+<strong>Physiotherapy documentation:</strong>
+Record pain, range of motion, strength, sensation, reflexes,
+functional status and changes over time.
+</div>
+</section>
+
+<section id="rehab">
+<h2>10. Physiotherapy Management and Rehabilitation</h2>
+
+<p>
+Management depends on the mechanism, location and severity of the
+lesion, associated injuries, surgical procedures and recovery stage.
+The following are general educational principles rather than a
+patient-specific protocol.
+</p>
+
+<h3>10.1 Protection and education</h3>
+<ul>
+<li>Follow medical and surgical precautions.</li>
+<li>Protect healing neural structures and any repair.</li>
+<li>Educate about positioning and joint protection.</li>
+<li>Monitor pain, swelling and changes in neurological function.</li>
+</ul>
+
+<h3>10.2 Maintain joint mobility</h3>
+<ul>
+<li>Appropriate passive and active-assisted range of motion.</li>
+<li>Prevent shoulder, elbow, wrist and hand contractures.</li>
+<li>Maintain flexibility without excessive traction.</li>
+<li>Use splinting when indicated by the treating team.</li>
+</ul>
+
+<h3>10.3 Muscle activation and strengthening</h3>
+<ul>
+<li>Begin with appropriate activation of available muscles.</li>
+<li>Progress exercises according to recovery and muscle response.</li>
+<li>Use graded resistance when safe.</li>
+<li>Avoid overloading denervated or recovering muscles.</li>
+</ul>
+
+<h3>10.4 Sensory re-education</h3>
+<ul>
+<li>Structured sensory stimulation when appropriate.</li>
+<li>Visual feedback during functional tasks.</li>
+<li>Education regarding skin protection when sensation is impaired.</li>
+</ul>
+
+<h3>10.5 Functional rehabilitation</h3>
+<ul>
+<li>Task-specific reaching activities.</li>
+<li>Hand function and dexterity training.</li>
+<li>Graded activities of daily living.</li>
+<li>Work and recreational task adaptation.</li>
+</ul>
+
+<h3>10.6 Outcome monitoring</h3>
+<p>
+Use appropriate measures to monitor pain, strength, range of motion,
+sensation and functional ability. Select measures based on the
+patient's presentation and clinical goals.
+</p>
+
+<div class="warning">
+Neural mobilisation, aggressive stretching and resisted exercise
+are not automatically appropriate for every plexus injury.
+Exercise selection and progression must follow individual assessment
+and specialist precautions.
+</div>
+</section>
+
+<section id="case">
+<h2>11. Clinical Case Study</h2>
+
+<div class="mini-card">
+<strong>Case:</strong>
+A 25-year-old patient presents after a traction injury to the shoulder.
+The patient reports difficulty lifting the arm and bending the elbow.
+Examination identifies weakness of shoulder abduction and elbow flexion.
+</div>
+
+<h3>Questions for clinical reasoning</h3>
+<ol>
+<li>Which part of the brachial plexus may be involved?</li>
+<li>Which roots contribute to this region?</li>
+<li>Which muscles should be assessed?</li>
+<li>What sensory areas should be examined?</li>
+<li>What other injuries or diagnoses should be excluded?</li>
+</ol>
+
+<h3>Discussion</h3>
+<p>
+An upper trunk lesion involving C5–C6 is one possible explanation.
+However, the findings are not sufficient to establish a diagnosis.
+A complete neurological and musculoskeletal examination is required.
+</p>
+</section>
+
+<section id="quiz">
+<h2>12. Knowledge Assessment – MCQs</h2>
+<p>Choose one answer for each question and check your score.</p>
+
+<div id="quiz-area"></div>
+<button onclick="checkQuiz()">Submit Answers</button>
+<button onclick="resetQuiz()">Reset Quiz</button>
+<p id="score" class="feedback"></p>
+</section>
+
+<section id="glossary">
+<h2>13. Glossary</h2>
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Plexus</td><td>A network of interconnected nerves.</td></tr>
+<tr><td>Anterior ramus</td><td>Anterior branch of a spinal nerve.</td></tr>
+<tr><td>Myotome</td><td>Muscle group primarily associated with a spinal nerve root.</td></tr>
+<tr><td>Dermatome</td><td>Area of skin primarily supplied by a spinal nerve root.</td></tr>
+<tr><td>Neuropraxia</td><td>A temporary conduction block without axonal disruption.</td></tr>
+<tr><td>Axonotmesis</td><td>Axonal disruption with connective tissue structures variably preserved.</td></tr>
+<tr><td>Neurotmesis</td><td>Severe nerve disruption involving connective tissue structures.</td></tr>
+<tr><td>Winging scapula</td><td>Abnormal prominence of the scapula from impaired stabilisation.</td></tr>
+</table>
+</section>
+
+<section id="references">
+<h2>14. References and Further Learning</h2>
+
+<ol>
+<li>Standring S, editor. Gray's Anatomy: The Anatomical Basis of Clinical Practice. Elsevier.</li>
+<li>Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy. Wolters Kluwer.</li>
+<li>Netter FH. Atlas of Human Anatomy. Elsevier.</li>
+<li>Preston DC, Shapiro BE. Electromyography and Neuromuscular Disorders. Elsevier.</li>
+<li>American Association of Neuromuscular &amp; Electrodiagnostic Medicine (AANEM): <a href="https://www.aanem.org/" target="_blank">Official website</a>.</li>
+<li>Physiopedia: <a href="https://www.physio-pedia.com/" target="_blank">Physiotherapy learning resource</a>.</li>
+<li>PEDro: <a href="https://pedro.org.au/" target="_blank">Physiotherapy Evidence Database</a>.</li>
+<li>PubMed: <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank">Biomedical literature database</a>.</li>
+</ol>
+
+<div class="note">
+<strong>Academic note:</strong> This educational page is an original
+learning resource. Verify clinical decisions against current evidence,
+relevant textbooks and specialist guidance. It is not a substitute
+for supervised clinical training.
+</div>
+</section>
+
+</main>
+</div>
+</div>
+
+<footer>
+<strong>PhysioHub Learning</strong>
+<p>Learn Anatomy. Understand Function. Improve Clinical Practice.</p>
+<p>© 2026 PhysioHub Learning</p>
+</footer>
+
+<script>
+const questions = [
+{
+q:"1. The brachial plexus is mainly formed by which spinal nerve roots?",
+o:["C1–C4","C5–T1","T2–T6","L1–L5"],
+a:1,
+e:"The classical brachial plexus is formed by the anterior rami of C5–T1."
+},
+{
+q:"2. Which nerve arises directly from the roots?",
+o:["Axillary","Radial","Long thoracic","Ulnar"],
+a:2,
+e:"The long thoracic nerve arises from C5–C7 roots."
+},
+{
+q:"3. Which trunk is formed by C5 and C6?",
+o:["Lower trunk","Middle trunk","Upper trunk","Medial trunk"],
+a:2,
+e:"C5 and C6 combine to form the upper trunk."
+},
+{
+q:"4. Which nerve supplies the deltoid?",
+o:["Axillary","Median","Ulnar","Musculocutaneous"],
+a:0,
+e:"The axillary nerve supplies the deltoid and teres minor."
+},
+{
+q:"5. Which nerve is associated with wrist drop after a significant lesion?",
+o:["Median","Radial","Ulnar","Axillary"],
+a:1,
+e:"Radial nerve injury can impair wrist and finger extension."
+},
+{
+q:"6. Which nerve supplies serratus anterior?",
+o:["Suprascapular","Long thoracic","Axillary","Dorsal scapular"],
+a:1,
+e:"The long thoracic nerve supplies serratus anterior."
+},
+{
+q:"7. Which cord gives rise to the ulnar nerve?",
+o:["Lateral","Posterior","Medial","Upper"],
+a:2,
+e:"The ulnar nerve arises from the medial cord."
+},
+{
+q:"8. Which root is commonly tested using finger abduction?",
+o:["C5","C6","C7","T1"],
+a:3,
+e:"Finger abduction primarily assesses T1 contribution through the intrinsic hand muscles."
+},
+{
+q:"9. Erb-type palsy commonly involves which region?",
+o:["Upper trunk","Lower trunk","Medial cord only","Posterior cord only"],
+a:0,
+e:"Erb-type palsy commonly involves the upper trunk, particularly C5–C6."
+},
+{
+q:"10. The cords are named according to their relationship with which structure?",
+o:["Clavicle","Axillary artery","Humerus","Scapula"],
+a:1,
+e:"The cords are named lateral, medial and posterior in relation to the second part of the axillary artery."
+}
+];
+
+function renderQuiz(){
+ const area=document.getElementById("quiz-area");
+ area.innerHTML="";
+ questions.forEach((q,i)=>{
+  const div=document.createElement("div");
+  div.className="question";
+  let html="<strong>"+q.q+"</strong>";
+  q.o.forEach((option,j)=>{
+   html+=`<label><input type="radio" name="q${i}" value="${j}"> ${option}</label>`;
+  });
+  div.innerHTML=html;
+  area.appendChild(div);
+ });
+}
+function checkQuiz(){
+ let score=0;
+ let output="";
+ questions.forEach((q,i)=>{
+  const selected=document.querySelector(`input[name="q${i}"]:checked`);
+  if(selected && Number(selected.value)===q.a) score++;
+  output+=`<p>${q.q}<br><strong>Answer: ${q.o[q.a]}</strong><br>${q.e}</p>`;
+ });
+ document.getElementById("score").innerHTML=
+  `Your score: ${score}/${questions.length}`+output;
+}
+function resetQuiz(){
+ document.getElementById("score").innerHTML="";
+ renderQuiz();
+}
+renderQuiz();
+</script>
+
+</body>
+</html>
