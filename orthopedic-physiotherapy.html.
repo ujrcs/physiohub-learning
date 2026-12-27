@@ -1,1 +1,964 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Complete orthopedic physiotherapy assessment and treatment guide for BPT and MPT students.">
+<title>Orthopedic Physiotherapy | PhysioHub Learning</title>
+
+<style>
+:root{
+ --bg:#071522;--panel:#102638;--panel2:#153247;
+ --teal:#20c6b4;--text:#eaf4f8;--muted:#b1c4ce;
+ --border:#29485b;--warning:#f4bd63;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--bg);color:var(--text);
+ font-family:Arial,Helvetica,sans-serif;line-height:1.7
+}
+header{
+ padding:38px 20px;text-align:center;
+ background:linear-gradient(130deg,#092638,#075b61);
+ border-bottom:3px solid var(--teal)
+}
+header h1{font-size:clamp(27px,5vw,42px);margin:0 0 10px}
+header p{max-width:850px;margin:auto;color:#d8eeee}
+nav{
+ position:sticky;top:0;z-index:10;background:#0b1e2d;
+ padding:12px;display:flex;gap:9px;overflow-x:auto;
+ border-bottom:1px solid var(--border)
+}
+nav a{
+ color:var(--text);text-decoration:none;white-space:nowrap;
+ padding:7px 12px;border:1px solid var(--border);
+ border-radius:20px;font-size:13px
+}
+nav a:hover{background:var(--teal);color:#061a25}
+main{max-width:1100px;margin:auto;padding:20px}
+section{
+ background:var(--panel);padding:22px;margin:20px 0;
+ border:1px solid var(--border);border-radius:14px;
+ scroll-margin-top:75px
+}
+h2{color:var(--teal);border-bottom:1px solid var(--border);padding-bottom:9px}
+h3{color:#8de6dc;margin-top:24px}
+h4{color:#d6f2ee;margin-bottom:5px}
+p,li{color:var(--muted)}
+strong{color:var(--text)}
+.card{
+ background:var(--panel2);padding:15px;margin:12px 0;
+ border-radius:10px;border-left:3px solid var(--teal)
+}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.tag{
+ display:inline-block;background:#174b51;color:#aaf4e9;
+ padding:4px 9px;border-radius:20px;font-size:12px;margin:3px
+}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--border);padding:10px;text-align:left;vertical-align:top}
+th{background:#174454;color:#b9f5eb}
+tr:nth-child(even){background:#112d3d}
+.note{
+ background:#3b3020;border-left:4px solid var(--warning);
+ padding:14px;border-radius:8px;color:#ffe4b3;margin:14px 0
+}
+.safe{
+ background:#123c3b;border-left:4px solid var(--teal);
+ padding:14px;border-radius:8px;margin:14px 0
+}
+button{
+ background:var(--teal);color:#05212a;border:0;
+ padding:11px 17px;border-radius:8px;font-weight:bold;cursor:pointer
+}
+button:hover{opacity:.85}
+details{
+ background:var(--panel2);padding:13px;margin:9px 0;border-radius:8px
+}
+summary{cursor:pointer;color:#9ce9df;font-weight:bold}
+input[type=radio]{accent-color:var(--teal)}
+.quiz-question{padding:13px 0;border-bottom:1px solid var(--border)}
+footer{text-align:center;padding:30px;color:var(--muted)}
+a{color:#73ddd2}
+.small{font-size:13px}
+</style>
+</head>
+
+<body>
+
+<header>
+ <h1>Orthopedic Physiotherapy</h1>
+ <p>Complete Clinical Assessment, Examination, Clinical Reasoning and Treatment Guide</p>
+ <p><span class="tag">BPT Learning</span><span class="tag">MPT Learning</span><span class="tag">Clinical Practice</span></p>
+</header>
+
+<nav>
+ <a href="#intro">Introduction</a>
+ <a href="#assessment">Assessment</a>
+ <a href="#examination">Examination</a>
+ <a href="#special">Special Tests</a>
+ <a href="#regions">Body Regions</a>
+ <a href="#treatment">Treatment</a>
+ <a href="#protocols">Rehabilitation</a>
+ <a href="#redflags">Red Flags</a>
+ <a href="#outcomes">Outcome Measures</a>
+ <a href="#quiz">Quiz</a>
+</nav>
+
+<main>
+
+<section id="intro">
+<h2>1. Introduction to Orthopedic Physiotherapy</h2>
+<p>Orthopedic physiotherapy is a specialized area of physiotherapy concerned with assessment and rehabilitation of musculoskeletal conditions affecting bones, joints, muscles, tendons, ligaments, cartilage and related structures.</p>
+
+<h3>Main objectives</h3>
+<div class="grid">
+ <div class="card"><strong>Pain management</strong><p>Reduce pain and improve tolerance to movement.</p></div>
+ <div class="card"><strong>Restore mobility</strong><p>Improve joint range of motion and tissue flexibility.</p></div>
+ <div class="card"><strong>Improve strength</strong><p>Restore muscle strength, endurance and power.</p></div>
+ <div class="card"><strong>Functional recovery</strong><p>Improve walking, transfers, work and daily activities.</p></div>
+ <div class="card"><strong>Prevent recurrence</strong><p>Develop self-management and injury prevention strategies.</p></div>
+</div>
+
+<h3>Common orthopedic conditions</h3>
+<ul>
+<li>Osteoarthritis and rheumatoid arthritis</li>
+<li>Low back pain and cervical pain</li>
+<li>Shoulder impingement-related pain and rotator cuff disorders</li>
+<li>Adhesive capsulitis (frozen shoulder)</li>
+<li>ACL, PCL and meniscal injuries</li>
+<li>Fractures and post-operative conditions</li>
+<li>Tendinopathy and ligament sprains</li>
+<li>Plantar heel pain and ankle sprains</li>
+<li>Neck-related and peripheral nerve disorders</li>
+</ul>
+</section>
+
+<section id="assessment">
+<h2>2. Complete Orthopedic Physiotherapy Assessment</h2>
+<p>Assessment is a systematic process of collecting information, identifying impairments, understanding activity limitations and developing a treatment plan.</p>
+
+<h3>A. Patient identification</h3>
+<ul>
+<li>Patient name or identification number</li>
+<li>Age and gender, where clinically relevant</li>
+<li>Occupation and activity level</li>
+<li>Date of assessment</li>
+<li>Referral diagnosis and referring clinician</li>
+</ul>
+
+<h3>B. Chief complaints</h3>
+<p>Ask the patient to describe the main problem in their own words.</p>
+<div class="card">
+<strong>Example:</strong>
+<p>"Patient complains of right shoulder pain for three weeks, aggravated by overhead activities and reaching behind the back."</p>
+</div>
+
+<h3>C. History of present illness</h3>
+<ul>
+<li>Onset: sudden or gradual</li>
+<li>Duration: acute, subacute or persistent</li>
+<li>Mechanism: trauma, repetitive activity or unknown cause</li>
+<li>Location and distribution of symptoms</li>
+<li>Nature: sharp, dull, burning, aching or tingling</li>
+<li>Severity: pain rating from 0–10</li>
+<li>Aggravating factors and easing factors</li>
+<li>24-hour pattern and sleep disturbance</li>
+<li>Previous episodes and treatment received</li>
+<li>Progression: improving, worsening or unchanged</li>
+</ul>
+
+<h3>D. Pain assessment – SOCRATES</h3>
+<table>
+<tr><th>Letter</th><th>Meaning</th><th>Questions</th></tr>
+<tr><td>S</td><td>Site</td><td>Where is the pain?</td></tr>
+<tr><td>O</td><td>Onset</td><td>When and how did it start?</td></tr>
+<tr><td>C</td><td>Character</td><td>What does the pain feel like?</td></tr>
+<tr><td>R</td><td>Radiation</td><td>Does it spread anywhere?</td></tr>
+<tr><td>A</td><td>Associated symptoms</td><td>Any numbness, weakness or swelling?</td></tr>
+<tr><td>T</td><td>Timing</td><td>When does it occur?</td></tr>
+<tr><td>E</td><td>Exacerbating/relieving factors</td><td>What makes it better or worse?</td></tr>
+<tr><td>S</td><td>Severity</td><td>Rate the pain from 0–10.</td></tr>
+</table>
+
+<h3>E. Past medical and surgical history</h3>
+<ul>
+<li>Previous fractures, dislocations and injuries</li>
+<li>Previous orthopedic surgeries and dates</li>
+<li>Diabetes, osteoporosis and inflammatory disorders</li>
+<li>Cardiovascular and neurological conditions</li>
+<li>Current medications, including analgesics and anticoagulants</li>
+<li>Imaging, investigations and previous rehabilitation</li>
+</ul>
+
+<h3>F. Functional history</h3>
+<ul>
+<li>Difficulty walking, running or climbing stairs</li>
+<li>Difficulty sitting, standing and transferring</li>
+<li>Difficulty dressing, bathing or reaching overhead</li>
+<li>Work-related and sports-related limitations</li>
+<li>Sleep quality and participation in hobbies</li>
+</ul>
+
+<h3>G. Patient goals</h3>
+<p>Ask what the patient wants to achieve. Goals should be specific, measurable, achievable, relevant and time-bound (SMART).</p>
+<div class="card">
+<strong>Example:</strong> "Patient will walk independently for 20 minutes with manageable symptoms within four weeks," if appropriate to their condition.
+</div>
+</section>
+
+<section id="examination">
+<h2>3. Objective Examination</h2>
+<p>Perform examination with informed consent, appropriate exposure, privacy and comparison with the unaffected side when useful.</p>
+
+<h3>A. Observation</h3>
+<ul>
+<li>General posture and body alignment</li>
+<li>Swelling, redness, bruising or deformity</li>
+<li>Muscle wasting or asymmetry</li>
+<li>Scars and skin changes</li>
+<li>Gait pattern and use of walking aids</li>
+<li>Protective postures and movement behaviour</li>
+</ul>
+
+<h3>B. Palpation</h3>
+<p>Palpate relevant anatomical structures gently and systematically.</p>
+<ul>
+<li>Temperature and skin condition</li>
+<li>Tenderness and pain response</li>
+<li>Swelling and effusion</li>
+<li>Muscle tone and spasm</li>
+<li>Joint line and bony landmarks</li>
+<li>Tendon and ligament regions</li>
+</ul>
+
+<h3>C. Range of Motion (ROM)</h3>
+<p>ROM can be assessed using active and passive movements. Use a goniometer when appropriate and document the measurement, position and symptoms.</p>
+<table>
+<tr><th>Movement</th><th>Approximate reference ROM</th></tr>
+<tr><td>Shoulder flexion</td><td>0–180°</td></tr>
+<tr><td>Shoulder abduction</td><td>0–180°</td></tr>
+<tr><td>Elbow flexion</td><td>0–150°</td></tr>
+<tr><td>Forearm pronation</td><td>0–80°</td></tr>
+<tr><td>Forearm supination</td><td>0–80°</td></tr>
+<tr><td>Wrist flexion</td><td>0–80°</td></tr>
+<tr><td>Wrist extension</td><td>0–70°</td></tr>
+<tr><td>Hip flexion</td><td>0–120°</td></tr>
+<tr><td>Hip extension</td><td>0–20°</td></tr>
+<tr><td>Knee flexion</td><td>0–135°</td></tr>
+<tr><td>Ankle dorsiflexion</td><td>0–20°</td></tr>
+<tr><td>Ankle plantarflexion</td><td>0–50°</td></tr>
+</table>
+<p class="small">These are approximate adult reference values, not universal targets. Normal ranges vary with age, measurement method and individual anatomy.</p>
+
+<h3>D. Manual Muscle Testing (MMT)</h3>
+<table>
+<tr><th>Grade</th><th>Description</th></tr>
+<tr><td>0</td><td>No visible or palpable contraction</td></tr>
+<tr><td>1</td><td>Trace contraction without joint movement</td></tr>
+<tr><td>2</td><td>Full available movement in a gravity-eliminated position</td></tr>
+<tr><td>3</td><td>Full available movement against gravity</td></tr>
+<tr><td>4</td><td>Movement against gravity and moderate resistance</td></tr>
+<tr><td>5</td><td>Movement against gravity and strong resistance, within normal limits</td></tr>
+</table>
+<p>Record pain, substitution, fatigue and testing position. MMT grades 4 and 5 can be subjective; use dynamometry where available.</p>
+
+<h3>E. Neurological examination</h3>
+<ul>
+<li><strong>Myotomes:</strong> assess key muscle actions and strength.</li>
+<li><strong>Dermatomes:</strong> assess light touch and other appropriate sensory modalities.</li>
+<li><strong>Reflexes:</strong> biceps, brachioradialis, triceps, patellar and Achilles as indicated.</li>
+<li><strong>Neural mechanosensitivity:</strong> use appropriate tests such as SLR, slump or upper limb neurodynamic tests.</li>
+<li><strong>Coordination:</strong> assess when relevant to the presentation.</li>
+</ul>
+
+<h3>F. Muscle length and flexibility</h3>
+<ul>
+<li>Hamstring length – straight leg raise or other appropriate method</li>
+<li>Quadriceps length – Ely's test</li>
+<li>Hip flexor length – Thomas test</li>
+<li>Gastrocnemius and soleus length – weight-bearing lunge or equivalent</li>
+<li>Pectoral muscle length – appropriate positional assessment</li>
+</ul>
+
+<h3>G. Joint assessment</h3>
+<ul>
+<li>Joint accessory movement where indicated</li>
+<li>Joint play and end-feel</li>
+<li>Stability and ligament integrity</li>
+<li>Effusion and swelling</li>
+<li>Movement quality and symptom response</li>
+</ul>
+
+<h3>H. Functional assessment</h3>
+<ul>
+<li>Gait assessment</li>
+<li>Sit-to-stand test</li>
+<li>Single-leg stance</li>
+<li>Squat and step-down assessment</li>
+<li>Stair climbing</li>
+<li>Balance and reach tasks</li>
+<li>Task-specific lifting, reaching or carrying</li>
+</ul>
+</section>
+
+<section id="special">
+<h2>4. Orthopedic Special Tests</h2>
+<p>Special tests are used to support or challenge a clinical hypothesis. No single test should be used alone to diagnose a condition.</p>
+
+<h3>Shoulder</h3>
+<table>
+<tr><th>Test</th><th>Common clinical purpose</th></tr>
+<tr><td>Neer test</td><td>Shoulder pain associated with subacromial structures</td></tr>
+<tr><td>Hawkins-Kennedy test</td><td>Shoulder pain associated with subacromial structures</td></tr>
+<tr><td>Empty Can / Jobe test</td><td>Supraspinatus-related pain or weakness</td></tr>
+<tr><td>Drop Arm test</td><td>Possible significant rotator cuff dysfunction</td></tr>
+<tr><td>External Rotation Lag Sign</td><td>Possible posterosuperior cuff dysfunction</td></tr>
+<tr><td>Apprehension test</td><td>Anterior shoulder instability</td></tr>
+<tr><td>Speed's test</td><td>Biceps-related anterior shoulder pain</td></tr>
+</table>
+
+<h3>Elbow and wrist</h3>
+<table>
+<tr><th>Test</th><th>Common clinical purpose</th></tr>
+<tr><td>Cozen's test</td><td>Lateral elbow pain / lateral epicondylalgia</td></tr>
+<tr><td>Mill's test</td><td>Lateral elbow pain</td></tr>
+<tr><td>Maudsley's test</td><td>Lateral elbow pain</td></tr>
+<tr><td>Valgus stress test</td><td>Medial elbow ligament stability</td></tr>
+<tr><td>Phalen's test</td><td>Median nerve / carpal tunnel-related symptoms</td></tr>
+<tr><td>Tinel's sign</td><td>Nerve irritation at the tested site</td></tr>
+<tr><td>Finkelstein test</td><td>Symptoms associated with De Quervain tenosynovitis</td></tr>
+</table>
+
+<h3>Cervical and lumbar spine</h3>
+<table>
+<tr><th>Test</th><th>Common clinical purpose</th></tr>
+<tr><td>Spurling test</td><td>Cervical radicular symptoms</td></tr>
+<tr><td>Cervical distraction test</td><td>Response of cervical radicular symptoms to distraction</td></tr>
+<tr><td>Upper Limb Neurodynamic Test</td><td>Upper limb neural mechanosensitivity</td></tr>
+<tr><td>Straight Leg Raise</td><td>Lumbosacral neural mechanosensitivity</td></tr>
+<tr><td>Slump test</td><td>Neural mechanosensitivity</td></tr>
+<tr><td>Femoral nerve stretch test</td><td>Upper lumbar / femoral nerve-related symptoms</td></tr>
+</table>
+
+<h3>Hip</h3>
+<table>
+<tr><th>Test</th><th>Common clinical purpose</th></tr>
+<tr><td>FABER test</td><td>Hip or sacroiliac-region symptom provocation</td></tr>
+<tr><td>FADIR test</td><td>Hip-related pain provocation</td></tr>
+<tr><td>Trendelenburg test</td><td>Pelvic control and hip abductor function</td></tr>
+<tr><td>Thomas test</td><td>Hip flexor length</td></tr>
+<tr><td>Log Roll test</td><td>Hip joint irritability or laxity assessment</td></tr>
+</table>
+
+<h3>Knee</h3>
+<table>
+<tr><th>Test</th><th>Common clinical purpose</th></tr>
+<tr><td>Lachman test</td><td>ACL integrity</td></tr>
+<tr><td>Anterior Drawer test</td><td>ACL integrity</td></tr>
+<tr><td>Posterior Drawer test</td><td>PCL integrity</td></tr>
+<tr><td>Valgus stress test</td><td>MCL integrity</td></tr>
+<tr><td>Varus stress test</td><td>LCL integrity</td></tr>
+<tr><td>McMurray test</td><td>Meniscal pathology</td></tr>
+<tr><td>Thessaly test</td><td>Meniscal symptoms, when safe to perform</td></tr>
+<tr><td>Patellar apprehension test</td><td>Patellar instability</td></tr>
+</table>
+
+<h3>Ankle and foot</h3>
+<table>
+<tr><th>Test</th><th>Common clinical purpose</th></tr>
+<tr><td>Anterior Drawer test</td><td>ATFL-related ankle instability</td></tr>
+<tr><td>Talar Tilt test</td><td>Collateral ankle ligament stability</td></tr>
+<tr><td>Squeeze test</td><td>Possible syndesmotic injury</td></tr>
+<tr><td>Thompson test</td><td>Achilles tendon rupture screening</td></tr>
+<tr><td>Windlass test</td><td>Plantar fascia-related symptoms</td></tr>
+</table>
+
+<div class="note">
+<strong>Clinical reminder:</strong> Special tests must be selected according to the patient's history and examination. Avoid provocative testing where fracture, acute rupture, severe instability or another serious condition is suspected.
+</div>
+</section>
+
+<section id="regions">
+<h2>5. Region-wise Orthopedic Assessment</h2>
+
+<h3>A. Shoulder assessment</h3>
+<ul>
+<li>Observe shoulder height, scapular position and muscle wasting.</li>
+<li>Palpate clavicle, AC joint, bicipital groove and relevant cuff tendons.</li>
+<li>Assess flexion, extension, abduction, internal and external rotation.</li>
+<li>Assess rotator cuff and scapular muscle strength.</li>
+<li>Use selected tests such as painful arc, Jobe and apprehension tests.</li>
+<li>Assess reaching, dressing, lifting and overhead activities.</li>
+</ul>
+
+<h3>B. Elbow assessment</h3>
+<ul>
+<li>Inspect carrying angle, swelling and deformity.</li>
+<li>Palpate epicondyles, olecranon and relevant tendons.</li>
+<li>Assess flexion, extension, pronation and supination.</li>
+<li>Test wrist flexors, extensors and grip strength.</li>
+<li>Assess nerve symptoms and functional gripping tasks.</li>
+</ul>
+
+<h3>C. Wrist and hand assessment</h3>
+<ul>
+<li>Observe swelling, deformity and thenar or hypothenar wasting.</li>
+<li>Assess wrist and finger ROM.</li>
+<li>Test grip and pinch strength.</li>
+<li>Assess median, ulnar and radial nerve function as indicated.</li>
+<li>Evaluate writing, buttoning, gripping and object handling.</li>
+</ul>
+
+<h3>D. Cervical spine assessment</h3>
+<ul>
+<li>Observe head posture and cervical alignment.</li>
+<li>Assess cervical flexion, extension, rotation and side flexion.</li>
+<li>Test relevant upper limb myotomes, dermatomes and reflexes.</li>
+<li>Assess neural mechanosensitivity where indicated.</li>
+<li>Evaluate neck-related functional limitations and headache symptoms.</li>
+</ul>
+
+<h3>E. Lumbar spine assessment</h3>
+<ul>
+<li>Observe lumbar posture and movement behaviour.</li>
+<li>Assess lumbar flexion, extension and side movements.</li>
+<li>Assess lower limb neurological status when indicated.</li>
+<li>Use SLR, slump or femoral nerve tests when appropriate.</li>
+<li>Assess walking, lifting, bending and sitting tolerance.</li>
+</ul>
+
+<h3>F. Hip assessment</h3>
+<ul>
+<li>Observe pelvic alignment and gait.</li>
+<li>Palpate relevant bony and soft tissue landmarks.</li>
+<li>Assess flexion, extension, abduction, adduction and rotation.</li>
+<li>Test hip abductors, extensors, flexors and rotators.</li>
+<li>Assess balance, single-leg stance and functional loading.</li>
+</ul>
+
+<h3>G. Knee assessment</h3>
+<ul>
+<li>Observe alignment, swelling, quadriceps wasting and gait.</li>
+<li>Assess joint effusion and patellar mobility where appropriate.</li>
+<li>Measure flexion and extension ROM.</li>
+<li>Test quadriceps, hamstrings and hip muscle strength.</li>
+<li>Assess ligament and meniscal integrity when indicated.</li>
+<li>Evaluate squat, stairs, walking and sit-to-stand.</li>
+</ul>
+
+<h3>H. Ankle and foot assessment</h3>
+<ul>
+<li>Observe foot posture, swelling and weight-bearing alignment.</li>
+<li>Assess dorsiflexion, plantarflexion, inversion and eversion.</li>
+<li>Test calf strength and intrinsic foot muscle function.</li>
+<li>Assess ligament stability and Achilles tendon where indicated.</li>
+<li>Evaluate gait, heel raises, balance and single-leg loading.</li>
+</ul>
+</section>
+
+<section id="treatment">
+<h2>6. Orthopedic Physiotherapy Treatment</h2>
+<p>Treatment is selected according to the patient's diagnosis, irritability, tissue healing stage, impairments, goals and response to loading.</p>
+
+<h3>A. Patient education</h3>
+<ul>
+<li>Explain the condition and expected recovery in understandable language.</li>
+<li>Discuss activity modification without unnecessary prolonged rest.</li>
+<li>Teach pacing and symptom monitoring.</li>
+<li>Explain home exercise technique and progression.</li>
+<li>Discuss sleep, work ergonomics and self-management.</li>
+</ul>
+
+<h3>B. Therapeutic exercises</h3>
+<div class="grid">
+<div class="card"><strong>ROM exercises</strong><p>Active, active-assisted and passive movement when indicated.</p></div>
+<div class="card"><strong>Stretching</strong><p>Improve flexibility when a relevant mobility restriction is present.</p></div>
+<div class="card"><strong>Isometric exercise</strong><p>Muscle contraction without visible joint movement.</p></div>
+<div class="card"><strong>Strengthening</strong><p>Progressive resistance using body weight, bands or weights.</p></div>
+<div class="card"><strong>Balance training</strong><p>Static and dynamic postural control tasks.</p></div>
+<div class="card"><strong>Functional training</strong><p>Squatting, stepping, lifting, reaching and task practice.</p></div>
+</div>
+
+<h3>C. Manual therapy</h3>
+<ul>
+<li>Joint mobilization when appropriate to address pain or mobility restrictions.</li>
+<li>Soft tissue techniques as an adjunct when they support patient goals.</li>
+<li>Selected muscle and tendon techniques based on assessment.</li>
+<li>Manual therapy should complement, not replace, active rehabilitation.</li>
+</ul>
+<p><strong>Joint mobilization grades – Maitland concept:</strong></p>
+<table>
+<tr><th>Grade</th><th>General description</th></tr>
+<tr><td>I</td><td>Small-amplitude movement near the beginning of range.</td></tr>
+<tr><td>II</td><td>Large-amplitude movement within the available range.</td></tr>
+<tr><td>III</td><td>Large-amplitude movement approaching end range.</td></tr>
+<tr><td>IV</td><td>Small-amplitude movement near end range.</td></tr>
+<tr><td>V</td><td>High-velocity, low-amplitude thrust technique; requires specific training, screening and appropriate clinical indication.</td></tr>
+</table>
+
+<h3>D. Electrotherapy and physical agents</h3>
+<table>
+<tr><th>Modality</th><th>Possible clinical role</th><th>Important consideration</th></tr>
+<tr><td>TENS</td><td>Short-term pain modulation</td><td>Does not correct the underlying cause.</td></tr>
+<tr><td>NMES</td><td>Assist muscle activation in selected cases</td><td>Check contraindications and skin sensation.</td></tr>
+<tr><td>Therapeutic ultrasound</td><td>Selected adjunctive applications</td><td>Evidence varies by condition; not a routine treatment for every injury.</td></tr>
+<tr><td>Superficial heat</td><td>Temporary comfort and relaxation</td><td>Avoid impaired sensation or unsafe skin conditions.</td></tr>
+<tr><td>Cryotherapy</td><td>Temporary pain relief</td><td>Protect skin and monitor sensation.</td></tr>
+</table>
+<div class="note">Physical agents are optional adjuncts. Prioritize appropriate exercise, education and functional rehabilitation. Screen for contraindications before using any modality.</div>
+
+<h3>E. Gait training</h3>
+<ul>
+<li>Assess gait deviations and walking aid requirements.</li>
+<li>Practice weight transfer and step control.</li>
+<li>Progress walking distance and speed according to tolerance.</li>
+<li>Practice stairs and uneven surfaces when appropriate.</li>
+</ul>
+
+<h3>F. Home exercise programme</h3>
+<ul>
+<li>Give clear exercise instructions and dosage.</li>
+<li>Explain acceptable symptom response and when to stop.</li>
+<li>Progress exercises gradually.</li>
+<li>Review adherence and technique at follow-up.</li>
+</ul>
+</section>
+
+<section id="protocols">
+<h2>7. Condition-wise Rehabilitation Principles</h2>
+<p>These are educational frameworks, not fixed prescriptions. Surgery, tissue injury, precautions and individual response can change the rehabilitation pathway.</p>
+
+<details>
+<summary>1. Osteoarthritis of the knee</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Pain, stiffness and swelling history.</li>
+<li>Knee ROM, quadriceps strength and hip strength.</li>
+<li>Gait, sit-to-stand, stairs and walking tolerance.</li>
+<li>Patient-reported functional limitations.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Education and activity pacing.</li>
+<li>Progressive quadriceps and hip strengthening.</li>
+<li>Functional strengthening: sit-to-stand and step exercises.</li>
+<li>Aerobic exercise such as walking or cycling as tolerated.</li>
+<li>Balance and gait training where indicated.</li>
+<li>Weight management support where appropriate.</li>
+</ul>
+</details>
+
+<details>
+<summary>2. Adhesive capsulitis (Frozen shoulder)</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Gradual onset of pain and stiffness.</li>
+<li>Restriction of active and passive shoulder ROM.</li>
+<li>External rotation is commonly particularly restricted.</li>
+<li>Assess sleep, dressing and reaching limitations.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Education about the variable recovery course.</li>
+<li>Gentle ROM exercises within tolerable symptom limits.</li>
+<li>Appropriate stretching based on irritability.</li>
+<li>Joint mobilization when indicated and tolerated.</li>
+<li>Progressive strengthening as mobility and pain permit.</li>
+</ul>
+</details>
+
+<details>
+<summary>3. Rotator cuff-related shoulder pain</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Pain with lifting or overhead activity.</li>
+<li>Shoulder ROM and painful movement pattern.</li>
+<li>Rotator cuff and scapular muscle strength.</li>
+<li>Functional reaching and lifting.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Modify aggravating loads temporarily.</li>
+<li>Progressive external and internal rotation strengthening.</li>
+<li>Scapular control and shoulder elevation exercises.</li>
+<li>Gradual return to overhead activity.</li>
+<li>Monitor strength and function over time.</li>
+</ul>
+</details>
+
+<details>
+<summary>4. Mechanical low back pain</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Pain behaviour and functional limitations.</li>
+<li>Lumbar movement and hip mobility.</li>
+<li>Lower limb neurological screening where indicated.</li>
+<li>Red flag screening and psychosocial factors.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Education and encouragement to remain active as appropriate.</li>
+<li>Individualized trunk and hip strengthening.</li>
+<li>Graded exposure to bending, lifting and daily activities.</li>
+<li>Aerobic activity and movement confidence.</li>
+<li>Manual therapy only as an adjunct when appropriate.</li>
+</ul>
+</details>
+
+<details>
+<summary>5. Cervical pain</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Neck pain history and movement limitations.</li>
+<li>Upper limb neurological screening when indicated.</li>
+<li>Headache and functional impact assessment.</li>
+<li>Screen for trauma and serious pathology.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Education and activity modification.</li>
+<li>Gentle cervical ROM exercises.</li>
+<li>Neck and scapular muscle strengthening.</li>
+<li>Postural and work-task adjustments.</li>
+<li>Graded return to usual activities.</li>
+</ul>
+</details>
+
+<details>
+<summary>6. ACL injury and reconstruction</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Injury mechanism and surgical details.</li>
+<li>Swelling, pain and knee ROM.</li>
+<li>Quadriceps activation and strength.</li>
+<li>Gait, balance and functional control.</li>
+</ul>
+<h4>Rehabilitation principles</h4>
+<ul>
+<li>Follow surgeon-specific precautions and graft considerations.</li>
+<li>Early priorities commonly include swelling management, extension ROM and quadriceps activation.</li>
+<li>Progressive strengthening and neuromuscular control.</li>
+<li>Running, jumping and agility only after appropriate criteria are met.</li>
+<li>Return to sport requires objective testing and medical-team clearance.</li>
+</ul>
+</details>
+
+<details>
+<summary>7. Ankle sprain</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Mechanism of injury and weight-bearing ability.</li>
+<li>Swelling, bruising and tenderness.</li>
+<li>ROM, calf strength and ligament assessment.</li>
+<li>Balance and gait.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Protect the injured area and use appropriate support.</li>
+<li>Progress weight-bearing according to injury severity.</li>
+<li>Restore ankle ROM and calf strength.</li>
+<li>Balance and proprioceptive training.</li>
+<li>Progress to running, hopping and sport-specific tasks when ready.</li>
+</ul>
+</details>
+
+<details>
+<summary>8. Lateral elbow tendinopathy</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Grip-related pain and activity history.</li>
+<li>Tenderness around the lateral epicondyle.</li>
+<li>Resisted wrist extension and grip function.</li>
+<li>Work and sporting load assessment.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Modify excessive or repetitive loading.</li>
+<li>Progressive wrist extensor strengthening.</li>
+<li>Grip strengthening as tolerated.</li>
+<li>Gradual return to work and sport demands.</li>
+</ul>
+</details>
+
+<details>
+<summary>9. Plantar heel pain</summary>
+<h4>Assessment</h4>
+<ul>
+<li>First-step pain and activity-related symptoms.</li>
+<li>Foot and ankle mobility.</li>
+<li>Calf strength and flexibility.</li>
+<li>Footwear and loading history.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Load management and appropriate footwear advice.</li>
+<li>Progressive calf strengthening.</li>
+<li>Foot muscle strengthening.</li>
+<li>Plantar fascia-specific stretching when appropriate.</li>
+<li>Gradual return to walking and running loads.</li>
+</ul>
+</details>
+
+<details>
+<summary>10. Fracture rehabilitation</summary>
+<h4>Assessment</h4>
+<ul>
+<li>Fracture site, type, fixation and healing status.</li>
+<li>Surgeon-prescribed weight-bearing restrictions.</li>
+<li>Pain, swelling and adjacent joint ROM.</li>
+<li>Muscle strength, mobility and functional ability.</li>
+</ul>
+<h4>Treatment principles</h4>
+<ul>
+<li>Follow fracture and fixation precautions.</li>
+<li>Maintain mobility of permitted joints.</li>
+<li>Progress weight-bearing only when authorized.</li>
+<li>Restore strength and functional mobility progressively.</li>
+<li>Monitor for complications and delayed recovery.</li>
+</ul>
+</details>
+
+<h3>General rehabilitation progression</h3>
+<table>
+<tr><th>Stage</th><th>Focus</th><th>Examples</th></tr>
+<tr><td>Protection / symptom control</td><td>Protect healing tissue and manage symptoms</td><td>Education, supported movement, prescribed precautions</td></tr>
+<tr><td>Mobility</td><td>Restore appropriate movement</td><td>ROM and mobility exercises</td></tr>
+<tr><td>Strength</td><td>Restore capacity</td><td>Progressive resistance exercise</td></tr>
+<tr><td>Functional control</td><td>Improve balance and movement quality</td><td>Step-ups, balance, task practice</td></tr>
+<tr><td>Return to activity</td><td>Meet relevant functional demands</td><td>Running, lifting or sport-specific drills</td></tr>
+</table>
+</section>
+
+<section id="redflags">
+<h2>8. Red Flags and Clinical Precautions</h2>
+<div class="note">
+<strong>Urgent referral may be required:</strong>
+<ul>
+<li>Suspected fracture or dislocation after trauma.</li>
+<li>New bladder or bowel dysfunction, saddle sensory loss or severe/progressive neurological weakness.</li>
+<li>Suspected cauda equina syndrome.</li>
+<li>Possible spinal infection or malignancy based on concerning history and clinical findings.</li>
+<li>Hot, swollen joint with fever or systemic illness.</li>
+<li>Possible deep vein thrombosis: unexplained unilateral calf swelling, warmth and pain.</li>
+<li>Possible pulmonary embolism: sudden breathlessness, chest pain or fainting.</li>
+<li>Cold, pale limb or suspected acute vascular compromise.</li>
+</ul>
+<strong>Action:</strong> Stop routine treatment and arrange urgent medical assessment or emergency care according to the presentation.
+</div>
+
+<h3>Precautions during physiotherapy</h3>
+<ul>
+<li>Review post-operative protocols before treatment.</li>
+<li>Respect weight-bearing and movement restrictions.</li>
+<li>Check skin integrity and sensation before physical agents.</li>
+<li>Monitor symptoms during exercise and after treatment.</li>
+<li>Do not force painful or unstable joints.</li>
+<li>Use appropriate consent, infection control and patient handling.</li>
+</ul>
+</section>
+
+<section id="outcomes">
+<h2>9. Orthopedic Outcome Measures</h2>
+<table>
+<tr><th>Region / condition</th><th>Examples of outcome measures</th></tr>
+<tr><td>General pain</td><td>Numeric Pain Rating Scale (NPRS), Visual Analogue Scale (VAS)</td></tr>
+<tr><td>Shoulder</td><td>SPADI, QuickDASH, ASES</td></tr>
+<tr><td>Elbow / upper limb</td><td>QuickDASH, Patient-Rated Tennis Elbow Evaluation</td></tr>
+<tr><td>Low back pain</td><td>Oswestry Disability Index, Roland-Morris Disability Questionnaire</td></tr>
+<tr><td>Neck pain</td><td>Neck Disability Index</td></tr>
+<tr><td>Hip</td><td>HOOS, WOMAC</td></tr>
+<tr><td>Knee</td><td>KOOS, WOMAC, LEFS</td></tr>
+<tr><td>Ankle / foot</td><td>FAAM, LEFS</td></tr>
+<tr><td>Balance / mobility</td><td>Timed Up and Go, 10-Metre Walk Test, 6-Minute Walk Test</td></tr>
+</table>
+<p>Choose a validated measure suitable for the patient's condition, language and goals. Repeat it at appropriate intervals to track change.</p>
+</section>
+
+<section id="documentation">
+<h2>10. Physiotherapy Documentation</h2>
+<h3>SOAP format</h3>
+<div class="card">
+<strong>S – Subjective</strong>
+<p>Patient complaints, history, pain, aggravating and easing factors, functional limitations and goals.</p>
+</div>
+<div class="card">
+<strong>O – Objective</strong>
+<p>Observation, palpation, ROM, MMT, neurological findings, special tests and functional measures.</p>
+</div>
+<div class="card">
+<strong>A – Assessment</strong>
+<p>Clinical interpretation, key impairments, activity limitations, response to treatment and progress.</p>
+</div>
+<div class="card">
+<strong>P – Plan</strong>
+<p>Treatment provided, home exercise programme, progression, review plan and referral if needed.</p>
+</div>
+
+<h3>Sample assessment record</h3>
+<table>
+<tr><th>Item</th><th>Example entry</th></tr>
+<tr><td>Chief complaint</td><td>Right knee pain during stair climbing</td></tr>
+<tr><td>Duration</td><td>Three weeks</td></tr>
+<tr><td>Pain score</td><td>5/10 during activity</td></tr>
+<tr><td>ROM</td><td>Measure and record actual knee flexion and extension</td></tr>
+<tr><td>MMT</td><td>Record actual quadriceps and hip muscle grades</td></tr>
+<tr><td>Function</td><td>Difficulty with stairs and repeated sit-to-stand</td></tr>
+<tr><td>Plan</td><td>Individualized education, strengthening and functional training</td></tr>
+</table>
+<p class="small">This is a documentation example, not a real patient diagnosis or prescription.</p>
+</section>
+
+<section id="clinical">
+<h2>11. Clinical Reasoning – How to Plan Treatment</h2>
+<ol>
+<li>Identify the patient's main complaint and goals.</li>
+<li>Screen for serious pathology and referral needs.</li>
+<li>Develop a hypothesis from the history.</li>
+<li>Select relevant objective tests to examine that hypothesis.</li>
+<li>Identify impairments and functional limitations.</li>
+<li>Choose interventions that address the identified problems.</li>
+<li>Set measurable short-term and long-term goals.</li>
+<li>Reassess and modify the plan according to response.</li>
+</ol>
+
+<div class="safe">
+<strong>Example clinical reasoning:</strong>
+<p>A patient reports knee pain and difficulty climbing stairs. Assessment may identify reduced quadriceps strength and reduced tolerance to repeated step-ups. A treatment plan could include education, progressive quadriceps strengthening and graded stair practice, provided serious pathology and relevant precautions have been considered.</p>
+</div>
+</section>
+
+<section id="quiz">
+<h2>12. Orthopedic Physiotherapy MCQ Quiz</h2>
+<p>Test your understanding. Select one answer for each question.</p>
+<form id="quizForm">
+
+<div class="quiz-question">
+<strong>1. Which scale is commonly used to measure pain intensity?</strong><br>
+<label><input type="radio" name="q1" value="a"> Glasgow Coma Scale</label><br>
+<label><input type="radio" name="q1" value="b"> Numeric Pain Rating Scale</label><br>
+<label><input type="radio" name="q1" value="c"> Berg Balance Scale</label>
+</div>
+
+<div class="quiz-question">
+<strong>2. Which muscle group is primarily assessed during a knee extension MMT?</strong><br>
+<label><input type="radio" name="q2" value="a"> Quadriceps</label><br>
+<label><input type="radio" name="q2" value="b"> Hamstrings</label><br>
+<label><input type="radio" name="q2" value="c"> Gastrocnemius</label>
+</div>
+
+<div class="quiz-question">
+<strong>3. Lachman test is commonly used to assess which ligament?</strong><br>
+<label><input type="radio" name="q3" value="a"> PCL</label><br>
+<label><input type="radio" name="q3" value="b"> MCL</label><br>
+<label><input type="radio" name="q3" value="c"> ACL</label>
+</div>
+
+<div class="quiz-question">
+<strong>4. Which test is commonly used to assess hip flexor length?</strong><br>
+<label><input type="radio" name="q4" value="a"> Thomas test</label><br>
+<label><input type="radio" name="q4" value="b"> Phalen's test</label><br>
+<label><input type="radio" name="q4" value="c"> Lachman test</label>
+</div>
+
+<div class="quiz-question">
+<strong>5. Which measure is commonly used for low back disability?</strong><br>
+<label><input type="radio" name="q5" value="a"> SPADI</label><br>
+<label><input type="radio" name="q5" value="b"> Oswestry Disability Index</label><br>
+<label><input type="radio" name="q5" value="c"> ASES</label>
+</div>
+
+<div class="quiz-question">
+<strong>6. What does MMT grade 3 indicate?</strong><br>
+<label><input type="radio" name="q6" value="a"> No contraction</label><br>
+<label><input type="radio" name="q6" value="b"> Movement against gravity</label><br>
+<label><input type="radio" name="q6" value="c"> Movement only with maximum resistance</label>
+</div>
+
+<div class="quiz-question">
+<strong>7. Which test is commonly associated with carpal tunnel screening?</strong><br>
+<label><input type="radio" name="q7" value="a"> Phalen's test</label><br>
+<label><input type="radio" name="q7" value="b"> McMurray test</label><br>
+<label><input type="radio" name="q7" value="c"> FABER test</label>
+</div>
+
+<div class="quiz-question">
+<strong>8. What is an important part of ACL rehabilitation?</strong><br>
+<label><input type="radio" name="q8" value="a"> Ignore swelling</label><br>
+<label><input type="radio" name="q8" value="b"> Follow precautions and progress strength and function</label><br>
+<label><input type="radio" name="q8" value="c"> Start unrestricted jumping immediately</label>
+</div>
+
+<div class="quiz-question">
+<strong>9. Which finding needs urgent medical assessment?</strong><br>
+<label><input type="radio" name="q9" value="a"> Mild muscle soreness after exercise</label><br>
+<label><input type="radio" name="q9" value="b"> New bladder dysfunction with saddle sensory loss</label><br>
+<label><input type="radio" name="q9" value="c"> Mild stiffness after sitting</label>
+</div>
+
+<div class="quiz-question">
+<strong>10. What does SOAP stand for?</strong><br>
+<label><input type="radio" name="q10" value="a"> Subjective, Objective, Assessment, Plan</label><br>
+<label><input type="radio" name="q10" value="b"> Strength, Observation, Action, Pain</label><br>
+<label><input type="radio" name="q10" value="c"> Stretch, Operate, Assess, Practice</label>
+</div>
+
+<br>
+<button type="button" onclick="checkQuiz()">Submit Answers</button>
+<button type="reset" onclick="document.getElementById('result').innerHTML=''">Reset Quiz</button>
+</form>
+<div id="result" class="safe" aria-live="polite"></div>
+</section>
+
+<section id="references">
+<h2>13. Recommended Learning References</h2>
+<ul>
+<li><strong>Orthopaedic Physical Assessment</strong> – David J. Magee.</li>
+<li><strong>Joint Structure and Function</strong> – Cynthia Norkin and D. Joyce White.</li>
+<li><strong>Therapeutic Exercise: Foundations and Techniques</strong> – Carolyn Kisner, Lynn Allen Colby and John Borstad.</li>
+<li><strong>Musculoskeletal Examination and Assessment</strong> – Nicola J. Petty.</li>
+<li><strong>Clinical Sports Medicine</strong> – Brukner and Khan.</li>
+<li><strong>Guidelines:</strong> Use relevant current clinical practice guidelines from recognized professional and healthcare organizations for condition-specific decisions.</li>
+</ul>
+<p class="small">Use the latest available editions and verify clinical recommendations against current evidence and local practice standards.</p>
+</section>
+
+</main>
+
+<footer>
+<p><strong>PhysioHub Learning</strong></p>
+<p>Learn Anatomy • Understand Assessment • Improve Clinical Reasoning</p>
+<p class="small">Educational resource for physiotherapy students. Not a substitute for supervised clinical training or individualized medical care.</p>
+</footer>
+
+<script>
+function checkQuiz(){
+ const answers={
+ q1:"b",q2:"a",q3:"c",q4:"a",q5:"b",
+ q6:"b",q7:"a",q8:"b",q9:"b",q10:"a"
+ };
+ let score=0;
+ let unanswered=0;
+ for(let q in answers){
+  const selected=document.querySelector('input[name="'+q+'"]:checked');
+  if(!selected){unanswered++;continue;}
+  if(selected.value===answers[q])score++;
+ }
+ const result=document.getElementById("result");
+ if(unanswered>0){
+  result.innerHTML="Please answer all questions. Unanswered: "+unanswered;
+  return;
+ }
+ let message="";
+ if(score>=8)message="Excellent work! Keep learning.";
+ else if(score>=5)message="Good attempt. Revise the topics and try again.";
+ else message="Keep practising. Review the assessment and treatment sections.";
+ result.innerHTML="<h3>Your Score: "+score+"/10</h3><p>"+message+"</p>";
+}
+</script>
+
+</body>
+</html>
+
